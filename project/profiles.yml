@@ -1,0 +1,7 @@
+tuners:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: tuners.duckdb
+      threads: 1

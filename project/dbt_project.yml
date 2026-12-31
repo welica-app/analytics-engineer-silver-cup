@@ -1,0 +1,14 @@
+name: tuners
+version: "1.0"
+profile: tuners
+flags:
+  send_anonymous_usage_stats: false
+models:
+  tuners:
+    +materialized: table
+seeds:
+  tuners:
+    jobs:
+      +column_types: {done_on: varchar}
+    paper:
+      +column_types: {month: varchar}
